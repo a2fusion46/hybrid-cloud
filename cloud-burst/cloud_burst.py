@@ -487,7 +487,8 @@ class CloudBurstMonitor:
         signal.signal(signal.SIGTERM, self._handle_signal)
 
         # HTTP Server for manual triggers
-        self.httpd = HTTPServer(('localhost', 8080), ManualTriggerHandler)
+        port = int(os.environ.get("PORT", 8080))
+        self.httpd = HTTPServer(('0.0.0.0', port), ManualTriggerHandler)
         self.httpd.monitor = self
         self.server_thread = threading.Thread(target=self.httpd.serve_forever)
         self.server_thread.daemon = True

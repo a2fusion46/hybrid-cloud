@@ -2,6 +2,7 @@ services:
   # Next.js Dashboard
   - type: web
     name: hybrid-cloud-dashboard
+    plan: free
     env: node
     rootDir: dashboard
     buildCommand: npm install && npm run build
@@ -45,8 +46,9 @@ services:
         value: "30000"
 
   # Cloud Burst Agent (Background Worker)
-  - type: worker
+  - type: web
     name: cloud-burst-agent
+    plan: free
     env: python
     rootDir: cloud-burst
     buildCommand: pip install -r requirements.txt
