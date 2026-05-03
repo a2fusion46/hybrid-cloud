@@ -1,0 +1,21 @@
+2026-04-29 14:27:20 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:27:20 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 14:27:20 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:27:20 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-085720
+2026-04-29 14:27:21 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+Traceback (most recent call last):
+  File "/home/ankit/miniproject/cloud-burst/cloud_burst.py", line 729, in <module>
+    main()
+  File "/home/ankit/miniproject/cloud-burst/cloud_burst.py", line 725, in main
+    monitor = CloudBurstMonitor(args)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ankit/miniproject/cloud-burst/cloud_burst.py", line 490, in __init__
+    self.httpd = HTTPServer(('localhost', 8080), ManualTriggerHandler)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socketserver.py", line 457, in __init__
+    self.server_bind()
+  File "/usr/lib/python3.12/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib/python3.12/socketserver.py", line 473, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use

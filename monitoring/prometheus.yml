@@ -1,0 +1,122 @@
+# ═══════════════════════════════════════════════════════════════
+# prometheus.yml — Scrape configuration
+# ═══════════════════════════════════════════════════════════════
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  scrape_timeout: 10s
+  external_labels:
+    environment: "hybrid-cloud"
+    region: "ap-south-1"
+
+# ── Alert Rules ─────────────────────────────────────────────
+rule_files:
+  - "alert_rules.yml"
+
+# ── Alertmanager ────────────────────────────────────────────
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: ["alertmanager:9093"]
+
+# ── Scrape Targets ──────────────────────────────────────────
+scrape_configs:
+
+  # --- Prometheus self-monitoring ---
+  - job_name: "prometheus"
+    static_configs:
+      - targets: ["localhost:9090"]
+        labels:
+          instance: "prometheus"
+
+  # --- Node Exporter (Ubuntu on-prem host) ---
+  - job_name: "node_exporter"
+    scrape_interval: 10s
+    static_configs:
+      - targets: ["host.docker.internal:9100"]
+        labels:
+          instance: "ubuntu-onprem"
+          tier: "on-premises"
+    metric_relabel_configs:
+      # Drop high-cardinality metrics to save storage
+      - source_labels: [__name__]
+        regex: "node_scrape_collector_duration_seconds"
+        action: drop
+
+  # --- CloudWatch Exporter (AWS metrics) ---
+  - job_name: "cloudwatch"
+    scrape_interval: 60s
+    scrape_timeout: 55s
+    static_configs:
+      - targets: ["cloudwatch_exporter:9106"]
+        labels:
+          tier: "aws"
+
+  # --- Blackbox Exporter: VPN ICMP probes ---
+  - job_name: "blackbox_vpn_icmp"
+    scrape_interval: 30s
+    metrics_path: /probe
+    params:
+      module: [icmp_check]
+    static_configs:
+      - targets:
+          - "${VPN_TUNNEL1_IP:-203.0.113.1}"
+          - "${VPN_TUNNEL2_IP:-203.0.113.2}"
+        labels:
+          probe_type: "vpn_tunnel"
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: __param_target
+      - source_labels: [__param_target]
+        target_label: instance
+      - target_label: __address__
+        replacement: "blackbox_exporter:9115"
+
+  # --- Blackbox Exporter: RDS TCP probe ---
+  - job_name: "blackbox_rds_tcp"
+    scrape_interval: 30s
+    metrics_path: /probe
+    params:
+      module: [tcp_connect]
+    static_configs:
+      - targets:
+          - "${DB_HOST:-hybrid-db.ap-south-1.rds.amazonaws.com}:3306"
+        labels:
+          probe_type: "rds_mysql"
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: __param_target
+      - source_labels: [__param_target]
+        target_label: instance
+      - target_label: __address__
+        replacement: "blackbox_exporter:9115"
+
+  # --- Blackbox Exporter: S3 HTTPS probe ---
+  - job_name: "blackbox_s3_https"
+    scrape_interval: 60s
+    metrics_path: /probe
+    params:
+      module: [https_check]
+    static_configs:
+      - targets:
+          - "https://${S3_BUCKET_NAME:-hybrid-cloud-bucket-yourname}.s3.ap-south-1.amazonaws.com"
+        labels:
+          probe_type: "s3_endpoint"
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: __param_target
+      - source_labels: [__param_target]
+        target_label: instance
+      - target_label: __address__
+        replacement: "blackbox_exporter:9115"
+
+  # --- Alertmanager self-monitoring ---
+  - job_name: "alertmanager"
+    static_configs:
+      - targets: ["alertmanager:9093"]
+
+  # --- Grafana self-monitoring ---
+  - job_name: "grafana"
+    static_configs:
+      - targets: ["grafana:3000"]

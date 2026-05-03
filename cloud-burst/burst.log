@@ -1,0 +1,7 @@
+2026-04-21 04:10:37 [INFO   ] cloud-burst — ============================================================
+2026-04-21 04:10:37 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor
+2026-04-21 04:10:37 [INFO   ] cloud-burst — ============================================================
+2026-04-21 04:10:37 [INFO   ] cloud-burst — Cloud Burst Monitor started [DRY-RUN] — CPU threshold=75%, RAM threshold=80%, recovery at CPU<40% AND RAM<40%, polling every 30s
+2026-04-21 04:10:37 [INFO   ] cloud-burst — [DRY-RUN CW] {"event": "monitor_started", "mode": "DRY-RUN", "thresholds": {"cpu": 75.0, "ram": 80.0}}
+2026-04-21 04:25:32 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-21 04:25:36 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.

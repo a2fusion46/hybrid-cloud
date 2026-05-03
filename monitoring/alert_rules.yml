@@ -1,0 +1,173 @@
+# ═══════════════════════════════════════════════════════════════
+# alert_rules.yml — Prometheus alerting rules
+# ═══════════════════════════════════════════════════════════════
+
+groups:
+  # ── Infrastructure Alerts ─────────────────────────────────
+  - name: infrastructure
+    interval: 30s
+    rules:
+      - alert: HighCPUUsage
+        expr: 100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 80
+        for: 5m
+        labels:
+          severity: warning
+          team: sre
+        annotations:
+          summary: "High CPU usage on {{ $labels.instance }}"
+          description: "CPU usage is {{ printf \"%.1f\" $value }}% (threshold: 80%) for over 5 minutes."
+          runbook: "https://wiki.internal/runbooks/high-cpu"
+
+      - alert: CriticalCPUUsage
+        expr: 100 - (avg by(instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100) > 95
+        for: 2m
+        labels:
+          severity: critical
+          team: sre
+        annotations:
+          summary: "CRITICAL CPU on {{ $labels.instance }}"
+          description: "CPU at {{ printf \"%.1f\" $value }}% — possible runaway process or burst trigger."
+
+      - alert: HighMemoryUsage
+        expr: (1 - node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes) * 100 > 85
+        for: 5m
+        labels:
+          severity: warning
+          team: sre
+        annotations:
+          summary: "High memory usage on {{ $labels.instance }}"
+          description: "Memory usage is {{ printf \"%.1f\" $value }}% (threshold: 85%)."
+
+      - alert: DiskSpaceLow
+        expr: (1 - node_filesystem_avail_bytes{fstype!~"tmpfs|overlay"} / node_filesystem_size_bytes) * 100 > 85
+        for: 10m
+        labels:
+          severity: warning
+          team: sre
+        annotations:
+          summary: "Disk space low on {{ $labels.instance }}:{{ $labels.mountpoint }}"
+          description: "Disk usage is {{ printf \"%.1f\" $value }}%."
+
+      - alert: NodeDown
+        expr: up{job="node_exporter"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          team: sre
+        annotations:
+          summary: "Node exporter down on {{ $labels.instance }}"
+          description: "Cannot scrape node_exporter for 2+ minutes."
+
+  # ── VPN Alerts ────────────────────────────────────────────
+  - name: vpn
+    interval: 30s
+    rules:
+      - alert: VPNTunnelDown
+        expr: vpn_tunnel_up == 0
+        for: 2m
+        labels:
+          severity: critical
+          team: network
+        annotations:
+          summary: "VPN Tunnel {{ $labels.tunnel }} is DOWN"
+          description: "VPN tunnel {{ $labels.tunnel }} (peer: {{ $labels.peer }}) has been unreachable for 2+ minutes."
+          runbook: "https://wiki.internal/runbooks/vpn-down"
+
+      - alert: AllVPNTunnelsDown
+        expr: sum(vpn_tunnel_up) == 0
+        for: 1m
+        labels:
+          severity: critical
+          team: network
+          page: "true"
+        annotations:
+          summary: "ALL VPN tunnels are DOWN — hybrid connectivity lost"
+          description: "Both VPN tunnels are unreachable. On-premises to AWS connectivity is broken."
+
+      - alert: VPNProbeFailure
+        expr: probe_success{job="blackbox_vpn_icmp"} == 0
+        for: 3m
+        labels:
+          severity: warning
+          team: network
+        annotations:
+          summary: "Blackbox VPN probe failing for {{ $labels.instance }}"
+          description: "ICMP probe to {{ $labels.instance }} has been failing for 3+ minutes."
+
+  # ── AWS Alerts ────────────────────────────────────────────
+  - name: aws
+    interval: 60s
+    rules:
+      - alert: RDSHighConnections
+        expr: aws_rds_database_connections_average > 80
+        for: 5m
+        labels:
+          severity: warning
+          team: dba
+        annotations:
+          summary: "RDS connections high: {{ $labels.dbinstance_identifier }}"
+          description: "RDS instance has {{ printf \"%.0f\" $value }} active connections (threshold: 80)."
+
+      - alert: RDSCPUHigh
+        expr: aws_rds_cpuutilization_average > 80
+        for: 10m
+        labels:
+          severity: warning
+          team: dba
+        annotations:
+          summary: "RDS CPU high: {{ $labels.dbinstance_identifier }}"
+          description: "RDS CPU at {{ printf \"%.1f\" $value }}% for 10+ minutes."
+
+      - alert: RDSFreeStorageLow
+        expr: aws_rds_free_storage_space_average < 5368709120
+        for: 15m
+        labels:
+          severity: warning
+          team: dba
+        annotations:
+          summary: "RDS free storage < 5GB: {{ $labels.dbinstance_identifier }}"
+          description: "Only {{ printf \"%.1f\" ($value / 1073741824) }}GB free storage remaining."
+
+      - alert: EC2StatusCheckFailed
+        expr: aws_ec2_status_check_failed_average > 0
+        for: 5m
+        labels:
+          severity: critical
+          team: sre
+        annotations:
+          summary: "EC2 status check failing: {{ $labels.instance_id }}"
+
+  # ── Burst Alerts ──────────────────────────────────────────
+  - name: burst
+    interval: 60s
+    rules:
+      - alert: BurstInstanceRunning
+        expr: count(aws_ec2_instance_state{state="running",tag_ManagedBy="cloud-burst-script"}) > 0
+        for: 0m
+        labels:
+          severity: info
+          team: sre
+        annotations:
+          summary: "Cloud burst instance(s) running"
+          description: "{{ $value }} burst instance(s) are active."
+
+      - alert: BurstBudgetExceeded
+        expr: count(aws_ec2_instance_state{state="running",tag_ManagedBy="cloud-burst-script"}) > 3
+        for: 5m
+        labels:
+          severity: critical
+          team: sre
+          page: "true"
+        annotations:
+          summary: "Burst budget exceeded — {{ $value }} instances running"
+          description: "More than 3 burst instances have been running for 5+ minutes. Review and terminate excess."
+
+      - alert: BurstInstanceLongRunning
+        expr: (time() - aws_ec2_launch_time{tag_ManagedBy="cloud-burst-script"}) > 7200
+        for: 5m
+        labels:
+          severity: warning
+          team: sre
+        annotations:
+          summary: "Burst instance running > 2 hours"
+          description: "A burst instance has been running for over 2 hours. Verify it's still needed."

@@ -1,0 +1,149 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "EC2BurstInstanceManagement",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:RunInstances",
+        "ec2:TerminateInstances",
+        "ec2:DescribeInstances",
+        "ec2:DescribeInstanceStatus",
+        "ec2:DescribeImages",
+        "ec2:CreateTags"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "aws:RequestedRegion": "ap-south-1"
+        }
+      }
+    },
+    {
+      "Sid": "EC2RunInstancesSubnetRestriction",
+      "Effect": "Allow",
+      "Action": "ec2:RunInstances",
+      "Resource": [
+        "arn:aws:ec2:ap-south-1:*:subnet/subnet-0abc111",
+        "arn:aws:ec2:ap-south-1:*:security-group/sg-0abc333",
+        "arn:aws:ec2:ap-south-1:*:network-interface/*",
+        "arn:aws:ec2:ap-south-1:*:volume/*",
+        "arn:aws:ec2:ap-south-1:*:instance/*",
+        "arn:aws:ec2:ap-south-1::image/ami-*",
+        "arn:aws:ec2:ap-south-1:*:key-pair/hybrid-cloud-key"
+      ],
+      "Condition": {
+        "StringEquals": {
+          "ec2:InstanceType": ["t3.micro", "t3.medium"]
+        }
+      }
+    },
+    {
+      "Sid": "EC2TerminateOwnBurstOnly",
+      "Effect": "Allow",
+      "Action": "ec2:TerminateInstances",
+      "Resource": "arn:aws:ec2:ap-south-1:*:instance/*",
+      "Condition": {
+        "StringEquals": {
+          "ec2:ResourceTag/ManagedBy": "cloud-burst-script"
+        }
+      }
+    },
+    {
+      "Sid": "RDSReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "rds:DescribeDBInstances",
+        "rds:DescribeDBClusters",
+        "rds:ListTagsForResource"
+      ],
+      "Resource": "arn:aws:rds:ap-south-1:*:db:hybrid-cloud-mysql"
+    },
+    {
+      "Sid": "S3BackupBucketAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:ListBucket",
+        "s3:GetBucketLocation",
+        "s3:GetBucketVersioning"
+      ],
+      "Resource": [
+        "arn:aws:s3:::hybrid-cloud-bucket-yourname",
+        "arn:aws:s3:::hybrid-cloud-bucket-yourname/*"
+      ]
+    },
+    {
+      "Sid": "S3DenyDelete",
+      "Effect": "Deny",
+      "Action": [
+        "s3:DeleteBucket",
+        "s3:DeleteObject",
+        "s3:DeleteObjectVersion"
+      ],
+      "Resource": [
+        "arn:aws:s3:::hybrid-cloud-bucket-yourname",
+        "arn:aws:s3:::hybrid-cloud-bucket-yourname/*"
+      ]
+    },
+    {
+      "Sid": "CloudWatchLogsWrite",
+      "Effect": "Allow",
+      "Action": [
+        "logs:CreateLogGroup",
+        "logs:CreateLogStream",
+        "logs:PutLogEvents",
+        "logs:DescribeLogGroups",
+        "logs:DescribeLogStreams",
+        "logs:PutRetentionPolicy"
+      ],
+      "Resource": [
+        "arn:aws:logs:ap-south-1:*:log-group:/hybrid/*",
+        "arn:aws:logs:ap-south-1:*:log-group:/hybrid/*:log-stream:*"
+      ]
+    },
+    {
+      "Sid": "SNSPublishAlerts",
+      "Effect": "Allow",
+      "Action": [
+        "sns:Publish",
+        "sns:CreateTopic",
+        "sns:ListTopics",
+        "sns:TagResource"
+      ],
+      "Resource": "arn:aws:sns:ap-south-1:*:hybrid-cloud-burst-alerts"
+    },
+    {
+      "Sid": "IAMSelfServiceKeys",
+      "Effect": "Allow",
+      "Action": [
+        "iam:ListAccessKeys",
+        "iam:GetAccessKeyLastUsed",
+        "iam:CreateAccessKey",
+        "iam:DeleteAccessKey",
+        "iam:UpdateAccessKey",
+        "iam:GetUser"
+      ],
+      "Resource": "arn:aws:iam::*:user/${aws:username}"
+    },
+    {
+      "Sid": "DenyAllOutsideRegion",
+      "Effect": "Deny",
+      "Action": [
+        "ec2:*",
+        "rds:*",
+        "s3:*"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringNotEquals": {
+          "aws:RequestedRegion": "ap-south-1"
+        },
+        "ForAnyValue:StringNotLike": {
+          "aws:PrincipalArn": "arn:aws:iam::*:root"
+        }
+      }
+    }
+  ]
+}

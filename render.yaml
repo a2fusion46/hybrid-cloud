@@ -1,0 +1,64 @@
+services:
+  # Next.js Dashboard
+  - type: web
+    name: hybrid-cloud-dashboard
+    env: node
+    rootDir: dashboard
+    buildCommand: npm install && npm run build
+    startCommand: npm run start
+    envVars:
+      - key: AWS_ACCESS_KEY_ID
+        sync: false
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false
+      - key: AWS_DEFAULT_REGION
+        value: ap-south-1
+      - key: AWS_VPC_ID
+        sync: false
+      - key: AWS_PUBLIC_SUBNET_ID
+        sync: false
+      - key: AWS_PRIVATE_SUBNET_ID
+        sync: false
+      - key: AWS_SECURITY_GROUP_EC2
+        sync: false
+      - key: AWS_SECURITY_GROUP_RDS
+        sync: false
+      - key: EC2_INSTANCE_ID
+        sync: false
+      - key: EC2_KEY_PAIR_NAME
+        sync: false
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: S3_BUCKET_NAME
+        sync: false
+      - key: NEXT_PUBLIC_APP_NAME
+        value: "Hybrid Cloud Control Panel"
+      - key: NEXT_PUBLIC_REFRESH_INTERVAL
+        value: "30000"
+
+  # Cloud Burst Agent (Background Worker)
+  - type: worker
+    name: cloud-burst-agent
+    env: python
+    rootDir: cloud-burst
+    buildCommand: pip install -r requirements.txt
+    startCommand: python cloud_burst.py
+    envVars:
+      - key: AWS_ACCESS_KEY_ID
+        sync: false
+      - key: AWS_SECRET_ACCESS_KEY
+        sync: false
+      - key: AWS_DEFAULT_REGION
+        value: ap-south-1
+      - key: AWS_PUBLIC_SUBNET_ID
+        sync: false
+      - key: AWS_SECURITY_GROUP_EC2
+        sync: false

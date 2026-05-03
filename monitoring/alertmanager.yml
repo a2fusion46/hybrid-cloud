@@ -1,0 +1,145 @@
+# ═══════════════════════════════════════════════════════════════
+# alertmanager.yml — Alertmanager routing and receivers
+# ═══════════════════════════════════════════════════════════════
+
+global:
+  resolve_timeout: 5m
+  smtp_from: "alertmanager@hybrid-cloud.local"
+  smtp_smarthost: "${SMTP_HOST:-localhost:587}"
+  smtp_auth_username: "${SMTP_USER:-}"
+  smtp_auth_password: "${SMTP_PASSWORD:-}"
+  smtp_require_tls: true
+
+# ── Notification Templates ──────────────────────────────────
+templates:
+  - "/etc/alertmanager/templates/*.tmpl"
+
+# ── Inhibition Rules ───────────────────────────────────────
+# Suppress warning when critical is already firing
+inhibit_rules:
+  - source_matchers:
+      - severity="critical"
+    target_matchers:
+      - severity="warning"
+    equal: ["alertname", "instance"]
+
+  # If all tunnels down, suppress individual tunnel alerts
+  - source_matchers:
+      - alertname="AllVPNTunnelsDown"
+    target_matchers:
+      - alertname="VPNTunnelDown"
+
+# ── Routing Tree ───────────────────────────────────────────
+route:
+  receiver: "default-slack"
+  group_by: ["alertname", "severity", "team"]
+  group_wait: 30s
+  group_interval: 5m
+  repeat_interval: 4h
+
+  routes:
+    # Critical + page → PagerDuty + Slack
+    - matchers:
+        - severity="critical"
+        - page="true"
+      receiver: "pagerduty-critical"
+      group_wait: 10s
+      repeat_interval: 1h
+      continue: true
+
+    # Critical → Slack #critical channel
+    - matchers:
+        - severity="critical"
+      receiver: "slack-critical"
+      group_wait: 15s
+      repeat_interval: 2h
+
+    # VPN team alerts
+    - matchers:
+        - team="network"
+      receiver: "slack-network"
+      repeat_interval: 30m
+
+    # DBA alerts
+    - matchers:
+        - team="dba"
+      receiver: "slack-dba"
+      repeat_interval: 2h
+
+    # Info-level (burst notifications)
+    - matchers:
+        - severity="info"
+      receiver: "slack-info"
+      repeat_interval: 12h
+
+# ── Receivers ──────────────────────────────────────────────
+receivers:
+  - name: "default-slack"
+    slack_configs:
+      - api_url: "${SLACK_WEBHOOK_URL:-https://hooks.slack.com/services/PLACEHOLDER}"
+        channel: "#hybrid-cloud-alerts"
+        send_resolved: true
+        title: '{{ template "slack.title" . }}'
+        text: >-
+          {{ range .Alerts }}
+          *{{ .Labels.alertname }}* ({{ .Labels.severity }})
+          {{ .Annotations.summary }}
+          {{ .Annotations.description }}
+          {{ end }}
+        color: '{{ if eq .Status "firing" }}danger{{ else }}good{{ end }}'
+
+  - name: "slack-critical"
+    slack_configs:
+      - api_url: "${SLACK_WEBHOOK_URL:-https://hooks.slack.com/services/PLACEHOLDER}"
+        channel: "#hybrid-cloud-critical"
+        send_resolved: true
+        title: "🚨 CRITICAL: {{ .GroupLabels.alertname }}"
+        text: >-
+          {{ range .Alerts }}
+          *{{ .Labels.alertname }}* on {{ .Labels.instance }}
+          {{ .Annotations.description }}
+          {{ if .Annotations.runbook }}📖 Runbook: {{ .Annotations.runbook }}{{ end }}
+          {{ end }}
+        color: "danger"
+
+  - name: "slack-network"
+    slack_configs:
+      - api_url: "${SLACK_WEBHOOK_URL:-https://hooks.slack.com/services/PLACEHOLDER}"
+        channel: "#hybrid-cloud-network"
+        send_resolved: true
+        title: "🔌 Network: {{ .GroupLabels.alertname }}"
+        text: >-
+          {{ range .Alerts }}
+          {{ .Annotations.summary }}
+          {{ .Annotations.description }}
+          {{ end }}
+
+  - name: "slack-dba"
+    slack_configs:
+      - api_url: "${SLACK_WEBHOOK_URL:-https://hooks.slack.com/services/PLACEHOLDER}"
+        channel: "#hybrid-cloud-dba"
+        send_resolved: true
+        title: "🗄️ Database: {{ .GroupLabels.alertname }}"
+        text: >-
+          {{ range .Alerts }}
+          {{ .Annotations.summary }}
+          {{ .Annotations.description }}
+          {{ end }}
+
+  - name: "slack-info"
+    slack_configs:
+      - api_url: "${SLACK_WEBHOOK_URL:-https://hooks.slack.com/services/PLACEHOLDER}"
+        channel: "#hybrid-cloud-alerts"
+        send_resolved: true
+        title: "ℹ️ {{ .GroupLabels.alertname }}"
+        text: >-
+          {{ range .Alerts }}
+          {{ .Annotations.description }}
+          {{ end }}
+        color: "warning"
+
+  - name: "pagerduty-critical"
+    pagerduty_configs:
+      - service_key: "${PAGERDUTY_SERVICE_KEY:-PLACEHOLDER}"
+        severity: critical
+        description: "{{ .GroupLabels.alertname }}: {{ .CommonAnnotations.summary }}"

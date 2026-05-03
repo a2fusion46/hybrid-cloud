@@ -1,0 +1,88 @@
+# cloudwatch_exporter.yml — AWS CloudWatch metrics to scrape
+---
+region: ap-south-1
+period_seconds: 300
+set_timestamp: false
+delay_seconds: 600
+
+metrics:
+  # ── EC2 ───────────────────────────────────────────────────
+  - aws_namespace: AWS/EC2
+    aws_metric_name: CPUUtilization
+    aws_dimensions: [InstanceId]
+    aws_statistics: [Average, Maximum]
+
+  - aws_namespace: AWS/EC2
+    aws_metric_name: NetworkIn
+    aws_dimensions: [InstanceId]
+    aws_statistics: [Sum]
+
+  - aws_namespace: AWS/EC2
+    aws_metric_name: NetworkOut
+    aws_dimensions: [InstanceId]
+    aws_statistics: [Sum]
+
+  - aws_namespace: AWS/EC2
+    aws_metric_name: StatusCheckFailed
+    aws_dimensions: [InstanceId]
+    aws_statistics: [Average]
+
+  # ── RDS ───────────────────────────────────────────────────
+  - aws_namespace: AWS/RDS
+    aws_metric_name: DatabaseConnections
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average, Maximum]
+
+  - aws_namespace: AWS/RDS
+    aws_metric_name: CPUUtilization
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average]
+
+  - aws_namespace: AWS/RDS
+    aws_metric_name: FreeStorageSpace
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average]
+
+  - aws_namespace: AWS/RDS
+    aws_metric_name: ReadIOPS
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average]
+
+  - aws_namespace: AWS/RDS
+    aws_metric_name: WriteIOPS
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average]
+
+  - aws_namespace: AWS/RDS
+    aws_metric_name: FreeableMemory
+    aws_dimensions: [DBInstanceIdentifier]
+    aws_statistics: [Average]
+
+  # ── S3 ────────────────────────────────────────────────────
+  - aws_namespace: AWS/S3
+    aws_metric_name: BucketSizeBytes
+    aws_dimensions: [BucketName, StorageType]
+    aws_statistics: [Average]
+    range_seconds: 172800
+
+  - aws_namespace: AWS/S3
+    aws_metric_name: NumberOfObjects
+    aws_dimensions: [BucketName, StorageType]
+    aws_statistics: [Average]
+    range_seconds: 172800
+
+  # ── VPN ───────────────────────────────────────────────────
+  - aws_namespace: AWS/VPN
+    aws_metric_name: TunnelState
+    aws_dimensions: [VpnId]
+    aws_statistics: [Average]
+
+  - aws_namespace: AWS/VPN
+    aws_metric_name: TunnelDataIn
+    aws_dimensions: [VpnId]
+    aws_statistics: [Sum]
+
+  - aws_namespace: AWS/VPN
+    aws_metric_name: TunnelDataOut
+    aws_dimensions: [VpnId]
+    aws_statistics: [Sum]

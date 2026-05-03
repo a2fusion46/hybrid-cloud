@@ -1,0 +1,258 @@
+2026-04-21 04:10:37 [INFO   ] cloud-burst — ============================================================
+2026-04-21 04:10:37 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor
+2026-04-21 04:10:37 [INFO   ] cloud-burst — ============================================================
+2026-04-21 04:10:37 [INFO   ] cloud-burst — Cloud Burst Monitor started [DRY-RUN] — CPU threshold=75%, RAM threshold=80%, recovery at CPU<40% AND RAM<40%, polling every 30s
+2026-04-21 04:10:37 [INFO   ] cloud-burst — [DRY-RUN CW] {"event": "monitor_started", "mode": "DRY-RUN", "thresholds": {"cpu": 75.0, "ram": 80.0}}
+2026-04-21 04:25:32 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-21 04:25:36 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-22 01:55:17 [INFO   ] cloud-burst — ============================================================
+2026-04-22 01:55:17 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor
+2026-04-22 01:55:17 [INFO   ] cloud-burst — ============================================================
+2026-04-22 01:55:26 [INFO   ] cloud-burst — Created CloudWatch log group: /hybrid/burst
+2026-04-22 01:55:27 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260421-202518
+2026-04-22 01:55:27 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 01:55:27 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=75%, RAM threshold=80%, recovery at CPU<40% AND RAM<40%, polling every 30s
+2026-04-22 02:10:15 [INFO   ] cloud-burst — ============================================================
+2026-04-22 02:10:15 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor
+2026-04-22 02:10:15 [INFO   ] cloud-burst — ============================================================
+2026-04-22 02:10:16 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260421-204015
+2026-04-22 02:10:16 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 02:10:16 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=75%, RAM threshold=80%, recovery at CPU<40% AND RAM<40%, polling every 30s
+2026-04-22 02:21:39 [WARNING] cloud-burst — THRESHOLD BREACH — CPU=93.7% (limit=75%), RAM=36.6% (limit=80%) → launching burst instance
+2026-04-22 02:21:40 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 02:21:40 [WARNING] cloud-burst — AWS API call launch failed (attempt 1/3): An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'. — retrying in 2s
+2026-04-22 02:21:43 [WARNING] cloud-burst — AWS API call launch failed (attempt 2/3): An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'. — retrying in 4s
+2026-04-22 02:21:48 [WARNING] cloud-burst — AWS API call launch failed (attempt 3/3): An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'. — retrying in 8s
+2026-04-22 02:21:56 [ERROR  ] cloud-burst — Failed to launch burst instance: All 3 retries exhausted for launch: An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'.
+2026-04-22 08:40:00 [INFO   ] cloud-burst — ============================================================
+2026-04-22 08:40:00 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-22 08:40:00 [INFO   ] cloud-burst — ============================================================
+2026-04-22 08:40:00 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-22 08:40:00 [INFO   ] cloud-burst — Cloud Burst Monitor started [DRY-RUN] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-22 08:40:00 [INFO   ] cloud-burst — [DRY-RUN CW] {"event": "monitor_started", "mode": "DRY-RUN", "thresholds": {"cpu": 70.0, "ram": 80.0}}
+2026-04-22 08:40:09 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:40:11 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=13.5% → launching 2 burst instances
+2026-04-22 08:40:12 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 08:40:12 [INFO   ] cloud-burst — [DRY-RUN] Would launch 2 t3.micro instances (AMI=ami-0a1b0c508e1fa9fce) — CPU=13.5%, RAM=0.0%
+2026-04-22 08:40:12 [INFO   ] cloud-burst — [DRY-RUN CW] {"event": "burst_started", "instances_launched": 2, "ips": ["0.0.0.0", "0.0.0.1"], "trigger": "MANUAL", "timestamp": "2026-04-22T03:10:12.957752+00:00"}
+2026-04-22 08:40:12 [INFO   ] cloud-burst — [DRY-RUN SNS] ⚡ Cloud Burst STARTED (MANUAL): Burst instances launched.
+
+Count       : 2
+Type        : t3.micro
+CPU Metric  : 13.5%
+
+2026-04-22 08:50:35 [INFO   ] cloud-burst — ============================================================
+2026-04-22 08:50:35 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-22 08:50:35 [INFO   ] cloud-burst — ============================================================
+2026-04-22 08:50:36 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260422-032035
+2026-04-22 08:50:37 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 08:50:37 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-22 08:50:37 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-22 08:50:48 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:50:53 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=7.2% → launching 2 burst instances
+2026-04-22 08:50:53 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 08:50:55 [INFO   ] cloud-burst — Launched burst instance: i-07a51eb5996a8fad6 — waiting for running state...
+2026-04-22 08:51:10 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-07a51eb5996a8fad6, public_ip=3.7.255.68
+2026-04-22 08:51:10 [INFO   ] cloud-burst — Launched burst instance: i-07ab352d6f78f6750 — waiting for running state...
+2026-04-22 08:51:11 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-07ab352d6f78f6750, public_ip=3.111.50.209
+2026-04-22 08:51:11 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-22 08:51:14 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:51:16 [INFO   ] cloud-burst — Manual trigger ignored due to cooldown.
+2026-04-22 08:51:43 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:51:46 [INFO   ] cloud-burst — Manual trigger ignored due to cooldown.
+2026-04-22 08:52:06 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:52:06 [INFO   ] cloud-burst — Manual trigger ignored due to cooldown.
+2026-04-22 08:55:51 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=7.9% — terminating 2 burst instances
+2026-04-22 08:55:52 [INFO   ] cloud-burst — Terminating burst instance: i-07a51eb5996a8fad6 — waiting...
+2026-04-22 08:55:53 [INFO   ] cloud-burst — Terminating burst instance: i-07ab352d6f78f6750 — waiting...
+2026-04-22 08:55:53 [INFO   ] cloud-burst — Burst instance terminated: i-07a51eb5996a8fad6
+2026-04-22 08:55:53 [INFO   ] cloud-burst — Burst instance terminated: i-07ab352d6f78f6750
+2026-04-22 08:55:54 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-22 08:56:09 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:56:11 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 08:56:14 [INFO   ] cloud-burst — Manual trigger ignored due to cooldown.
+2026-04-22 09:03:29 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 09:03:34 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=11.8% → launching 2 burst instances
+2026-04-22 09:03:35 [INFO   ] cloud-burst — Launched burst instance: i-067fd8326f7dbac76 — waiting for running state...
+2026-04-22 09:03:51 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-067fd8326f7dbac76, public_ip=15.206.184.124
+2026-04-22 09:03:51 [INFO   ] cloud-burst — Launched burst instance: i-0af16cac670ad982c — waiting for running state...
+2026-04-22 09:03:51 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0af16cac670ad982c, public_ip=65.1.167.234
+2026-04-22 09:03:52 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-22 09:06:52 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=16.0% — terminating 2 burst instances
+2026-04-22 09:06:53 [INFO   ] cloud-burst — Terminating burst instance: i-067fd8326f7dbac76 — waiting...
+2026-04-22 09:06:54 [INFO   ] cloud-burst — Terminating burst instance: i-0af16cac670ad982c — waiting...
+2026-04-22 09:06:54 [INFO   ] cloud-burst — Burst instance terminated: i-067fd8326f7dbac76
+2026-04-22 09:06:54 [INFO   ] cloud-burst — Burst instance terminated: i-0af16cac670ad982c
+2026-04-22 09:06:55 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-22 09:21:57 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-22 09:21:59 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-22 13:13:46 [INFO   ] cloud-burst — ============================================================
+2026-04-22 13:13:46 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-22 13:13:46 [INFO   ] cloud-burst — ============================================================
+2026-04-22 13:13:47 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260422-074346
+2026-04-22 13:13:47 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 13:13:47 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-22 13:13:47 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-22 13:14:45 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 13:14:49 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=13.3% → launching 2 burst instances
+2026-04-22 13:14:49 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 13:14:50 [INFO   ] cloud-burst — Launched burst instance: i-0729d3e3a21e94093 — waiting for running state...
+2026-04-22 13:15:06 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0729d3e3a21e94093, public_ip=3.110.125.246
+2026-04-22 13:15:06 [INFO   ] cloud-burst — Launched burst instance: i-0441e2b6f2a554c1c — waiting for running state...
+2026-04-22 13:15:06 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0441e2b6f2a554c1c, public_ip=65.1.128.111
+2026-04-22 13:15:07 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-22 13:17:36 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 13:17:38 [INFO   ] cloud-burst — Manual trigger ignored due to cooldown.
+2026-04-22 13:19:03 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=9.2% — terminating 2 burst instances
+2026-04-22 13:19:03 [INFO   ] cloud-burst — Terminating burst instance: i-0729d3e3a21e94093 — waiting...
+2026-04-22 13:19:04 [INFO   ] cloud-burst — Terminating burst instance: i-0441e2b6f2a554c1c — waiting...
+2026-04-22 13:19:04 [INFO   ] cloud-burst — Burst instance terminated: i-0729d3e3a21e94093
+2026-04-22 13:19:04 [INFO   ] cloud-burst — Burst instance terminated: i-0441e2b6f2a554c1c
+2026-04-22 13:19:05 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-22 13:25:52 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 13:25:55 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=2.8% → launching 2 burst instances
+2026-04-22 13:25:57 [INFO   ] cloud-burst — Launched burst instance: i-0b6b795598dd74c5e — waiting for running state...
+2026-04-22 13:26:12 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-22 13:53:46 [INFO   ] cloud-burst — ============================================================
+2026-04-22 13:53:46 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-22 13:53:46 [INFO   ] cloud-burst — ============================================================
+2026-04-22 13:53:48 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260422-082347
+2026-04-22 13:53:49 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 13:53:49 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-22 13:53:49 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-22 13:54:06 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 13:54:10 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=3.6% → launching 2 burst instances
+2026-04-22 13:54:10 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 13:54:12 [INFO   ] cloud-burst — Launched burst instance: i-0501e8ca7ecdbc528 — waiting for running state...
+2026-04-22 13:54:28 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0501e8ca7ecdbc528, public_ip=13.204.252.201
+2026-04-22 13:54:28 [INFO   ] cloud-burst — Launched burst instance: i-089b88ca34444d329 — waiting for running state...
+2026-04-22 13:54:28 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-089b88ca34444d329, public_ip=13.203.70.209
+2026-04-22 13:54:29 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-22 13:58:43 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-22 13:58:43 [INFO   ] cloud-burst — Cleaning up burst instances before exit...
+2026-04-22 13:58:44 [INFO   ] cloud-burst — SCALE DOWN (SHUTDOWN) — CPU=0.2% — terminating 2 burst instances
+2026-04-22 13:58:45 [INFO   ] cloud-burst — Terminating burst instance: i-0501e8ca7ecdbc528 — waiting...
+2026-04-22 13:58:46 [INFO   ] cloud-burst — Terminating burst instance: i-089b88ca34444d329 — waiting...
+2026-04-22 15:33:35 [INFO   ] cloud-burst — ============================================================
+2026-04-22 15:33:35 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-22 15:33:35 [INFO   ] cloud-burst — ============================================================
+2026-04-22 15:33:36 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260422-100335
+2026-04-22 15:33:36 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-22 15:33:36 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-22 15:33:36 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-22 15:35:43 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-22 15:35:47 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=4.5% → launching 2 burst instances
+2026-04-22 15:35:47 [INFO   ] cloud-burst — Resolved AMI: ami-0a1b0c508e1fa9fce (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260410)
+2026-04-22 15:35:49 [INFO   ] cloud-burst — Launched burst instance: i-060c3c37aeba9612d — waiting for running state...
+2026-04-22 15:36:04 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-060c3c37aeba9612d, public_ip=3.110.200.8
+2026-04-22 15:36:04 [INFO   ] cloud-burst — Launched burst instance: i-0668a4883f78c27ad — waiting for running state...
+2026-04-22 15:36:04 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0668a4883f78c27ad, public_ip=52.66.229.99
+2026-04-22 15:36:05 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-22 15:39:05 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=5.0% — terminating 2 burst instances
+2026-04-22 15:39:06 [INFO   ] cloud-burst — Terminating burst instance: i-060c3c37aeba9612d — waiting...
+2026-04-22 15:39:06 [INFO   ] cloud-burst — Terminating burst instance: i-0668a4883f78c27ad — waiting...
+2026-04-22 15:39:37 [INFO   ] cloud-burst — Burst instance terminated: i-060c3c37aeba9612d
+2026-04-22 15:39:37 [INFO   ] cloud-burst — Burst instance terminated: i-0668a4883f78c27ad
+2026-04-22 15:39:37 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-22 15:40:03 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-22 15:40:06 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-23 19:48:23 [INFO   ] cloud-burst — ============================================================
+2026-04-23 19:48:23 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-23 19:48:23 [INFO   ] cloud-burst — ============================================================
+2026-04-23 19:48:24 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260423-141824
+2026-04-23 19:48:24 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-23 19:48:24 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-23 19:48:24 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-23 21:01:47 [INFO   ] cloud-burst — Received SIGTERM — initiating graceful shutdown...
+2026-04-23 21:01:50 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-29 13:27:23 [INFO   ] cloud-burst — ============================================================
+2026-04-29 13:27:23 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 13:27:23 [INFO   ] cloud-burst — ============================================================
+2026-04-29 13:27:29 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-075723
+2026-04-29 13:27:29 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-29 13:27:29 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-29 13:27:29 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-29 13:29:00 [INFO   ] cloud-burst — ============================================================
+2026-04-29 13:29:00 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 13:29:00 [INFO   ] cloud-burst — ============================================================
+2026-04-29 13:29:00 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-075900
+2026-04-29 13:29:01 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-29 13:32:00 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-29 13:32:00 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=27.9% → launching 2 burst instances
+2026-04-29 13:32:01 [INFO   ] cloud-burst — Resolved AMI: ami-07f919f92632ae971 (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260424)
+2026-04-29 13:32:02 [INFO   ] cloud-burst — Launched burst instance: i-0f5e59ba9e1af5e8e — waiting for running state...
+2026-04-29 13:32:18 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0f5e59ba9e1af5e8e, public_ip=13.203.29.76
+2026-04-29 13:32:18 [INFO   ] cloud-burst — Launched burst instance: i-07ec6c2fc5ceadc4e — waiting for running state...
+2026-04-29 13:32:18 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-07ec6c2fc5ceadc4e, public_ip=3.108.7.130
+2026-04-29 13:32:19 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-29 13:33:58 [INFO   ] cloud-burst — Received SIGINT — initiating graceful shutdown...
+2026-04-29 13:33:58 [INFO   ] cloud-burst — Cleaning up burst instances before exit...
+2026-04-29 13:33:59 [INFO   ] cloud-burst — SCALE DOWN (SHUTDOWN) — CPU=7.6% — terminating 2 burst instances
+2026-04-29 13:34:00 [INFO   ] cloud-burst — Terminating burst instance: i-0f5e59ba9e1af5e8e — waiting...
+2026-04-29 13:34:01 [INFO   ] cloud-burst — Terminating burst instance: i-07ec6c2fc5ceadc4e — waiting...
+2026-04-29 13:34:31 [INFO   ] cloud-burst — Burst instance terminated: i-0f5e59ba9e1af5e8e
+2026-04-29 13:34:32 [INFO   ] cloud-burst — Burst instance terminated: i-07ec6c2fc5ceadc4e
+2026-04-29 13:34:32 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (SHUTDOWN)
+2026-04-29 13:34:32 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-29 14:26:35 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:26:35 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 14:26:35 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:26:36 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-085635
+2026-04-29 14:26:36 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-29 14:26:36 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-29 14:26:36 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-29 14:27:20 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:27:20 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 14:27:20 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:27:20 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-085720
+2026-04-29 14:27:21 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-29 14:28:36 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-29 14:28:37 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=16.7% → launching 2 burst instances
+2026-04-29 14:28:37 [INFO   ] cloud-burst — Resolved AMI: ami-07f919f92632ae971 (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260424)
+2026-04-29 14:28:39 [INFO   ] cloud-burst — Launched burst instance: i-0f34b7ef707069a06 — waiting for running state...
+2026-04-29 14:28:54 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0f34b7ef707069a06, public_ip=13.200.18.57
+2026-04-29 14:28:54 [INFO   ] cloud-burst — Launched burst instance: i-035550e52ed43f50f — waiting for running state...
+2026-04-29 14:28:54 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-035550e52ed43f50f, public_ip=13.203.41.227
+2026-04-29 14:28:55 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-29 14:31:55 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=6.7% — terminating 2 burst instances
+2026-04-29 14:31:55 [INFO   ] cloud-burst — Terminating burst instance: i-0f34b7ef707069a06 — waiting...
+2026-04-29 14:31:56 [INFO   ] cloud-burst — Terminating burst instance: i-035550e52ed43f50f — waiting...
+2026-04-29 14:32:26 [INFO   ] cloud-burst — Burst instance terminated: i-0f34b7ef707069a06
+2026-04-29 14:32:26 [INFO   ] cloud-burst — Burst instance terminated: i-035550e52ed43f50f
+2026-04-29 14:32:27 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-29 14:40:58 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-29 14:41:02 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=9.6% → launching 2 burst instances
+2026-04-29 14:41:03 [INFO   ] cloud-burst — Launched burst instance: i-02242355d88eeead9 — waiting for running state...
+2026-04-29 14:41:19 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-02242355d88eeead9, public_ip=13.204.156.252
+2026-04-29 14:41:19 [INFO   ] cloud-burst — Launched burst instance: i-0b9d10f226d54c6d0 — waiting for running state...
+2026-04-29 14:41:19 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0b9d10f226d54c6d0, public_ip=13.200.36.13
+2026-04-29 14:41:19 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-29 14:44:19 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=6.7% — terminating 2 burst instances
+2026-04-29 14:44:20 [INFO   ] cloud-burst — Terminating burst instance: i-02242355d88eeead9 — waiting...
+2026-04-29 14:44:20 [INFO   ] cloud-burst — Terminating burst instance: i-0b9d10f226d54c6d0 — waiting...
+2026-04-29 14:44:36 [INFO   ] cloud-burst — Received SIGINT — initiating graceful shutdown...
+2026-04-29 14:44:51 [INFO   ] cloud-burst — Burst instance terminated: i-02242355d88eeead9
+2026-04-29 14:44:51 [INFO   ] cloud-burst — Burst instance terminated: i-0b9d10f226d54c6d0
+2026-04-29 14:44:51 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)
+2026-04-29 14:44:55 [INFO   ] cloud-burst — Cloud Burst Monitor stopped.
+2026-04-29 14:45:28 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:45:28 [INFO   ] cloud-burst —   Hybrid Cloud Burst Monitor (Autonomous Agent)
+2026-04-29 14:45:28 [INFO   ] cloud-burst — ============================================================
+2026-04-29 14:45:29 [INFO   ] cloud-burst — Created CloudWatch log stream: burst-monitor-20260429-091528
+2026-04-29 14:45:29 [INFO   ] cloud-burst — SNS topic ARN: arn:aws:sns:ap-south-1:911950667027:hybrid-cloud-burst-alerts
+2026-04-29 14:45:29 [INFO   ] cloud-burst — Started local HTTP server on port 8080 for manual triggers.
+2026-04-29 14:45:29 [INFO   ] cloud-burst — Cloud Burst Monitor started [LIVE] — CPU threshold=70%, RAM threshold=80%, recovery at CPU<40%, polling every 5s
+2026-04-29 14:46:39 [INFO   ] cloud-burst — Manual stress test triggered via HTTP.
+2026-04-29 14:46:40 [WARNING] cloud-burst — SCALE UP (MANUAL) — CPU=16.2% → launching 2 burst instances
+2026-04-29 14:46:40 [INFO   ] cloud-burst — Resolved AMI: ami-07f919f92632ae971 (ubuntu/images/hvm-ssd/ubuntu-jammy-22.04-amd64-server-20260424)
+2026-04-29 14:46:42 [INFO   ] cloud-burst — Launched burst instance: i-0637983a242e83a51 — waiting for running state...
+2026-04-29 14:46:57 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-0637983a242e83a51, public_ip=13.233.123.223
+2026-04-29 14:46:57 [INFO   ] cloud-burst — Launched burst instance: i-033640807a434dcdf — waiting for running state...
+2026-04-29 14:46:58 [INFO   ] cloud-burst — Burst instance RUNNING: id=i-033640807a434dcdf, public_ip=13.206.119.70
+2026-04-29 14:46:58 [INFO   ] cloud-burst — SNS notification sent: ⚡ Cloud Burst STARTED (MANUAL)
+2026-04-29 14:50:43 [INFO   ] cloud-burst — SCALE DOWN (AUTO) — CPU=8.2% — terminating 2 burst instances
+2026-04-29 14:50:44 [INFO   ] cloud-burst — Terminating burst instance: i-0637983a242e83a51 — waiting...
+2026-04-29 14:50:44 [INFO   ] cloud-burst — Terminating burst instance: i-033640807a434dcdf — waiting...
+2026-04-29 14:51:14 [INFO   ] cloud-burst — Burst instance terminated: i-0637983a242e83a51
+2026-04-29 14:51:15 [INFO   ] cloud-burst — Burst instance terminated: i-033640807a434dcdf
+2026-04-29 14:51:15 [INFO   ] cloud-burst — SNS notification sent: ✅ Cloud Burst ENDED (AUTO)

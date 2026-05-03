@@ -1,0 +1,1556 @@
+
+> hybrid-cloud-dashboard@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1618ms
+ ○ Compiling / ...
+ ✓ Compiled / in 7.7s (2891 modules)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '2c32c240-a0f9-48ed-8a03-39a0bad1620e',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '3c7d88fe-85a6-4cb7-9731-54b95480959d',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 8293ms
+ ○ Compiling /burst ...
+ ✓ Compiled /burst in 5.5s (5244 modules)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17762:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(action-browser)/./src/actions/ec2-actions.ts:111:21)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:418
+    at async rw (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:38:7978)
+    at async r6 (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1256)
+    at async doRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1438:30)
+    at async cacheEntry.responseCache.get.routeKind (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1599:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1507:28)
+    at async DevServer.renderPageComponent (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1931:24)
+    at async DevServer.renderToResponseImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1969:32)
+    at async DevServer.pipeImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:920:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:816:17)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/home/ankit/miniproject/dashboard/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:353:24)
+    at async requestHandlerImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '4f1b5046-84c8-4143-ad9a-4cee358f8b26',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ POST /burst 200 in 602ms
+launchBurstInstance error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17762:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async launchBurstInstance (webpack-internal:///(action-browser)/./src/actions/ec2-actions.ts:186:21)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:418
+    at async rw (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:38:7978)
+    at async r6 (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1256)
+    at async doRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1438:30)
+    at async cacheEntry.responseCache.get.routeKind (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1599:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1507:28)
+    at async DevServer.renderPageComponent (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1931:24)
+    at async DevServer.renderToResponseImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1969:32)
+    at async DevServer.pipeImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:920:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:816:17)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/home/ankit/miniproject/dashboard/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:353:24)
+    at async requestHandlerImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '703dc887-f796-4fa2-b918-a3871d1bdf14',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ POST /burst 200 in 394ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(action-browser)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17762:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(action-browser)/./src/actions/ec2-actions.ts:111:21)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:418
+    at async rw (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:38:7978)
+    at async r6 (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1256)
+    at async doRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1438:30)
+    at async cacheEntry.responseCache.get.routeKind (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1599:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1507:28)
+    at async DevServer.renderPageComponent (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1931:24)
+    at async DevServer.renderToResponseImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1969:32)
+    at async DevServer.pipeImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:920:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:816:17)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/home/ankit/miniproject/dashboard/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:353:24)
+    at async requestHandlerImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'dcd4f167-0716-46a0-bb16-0409ec5887ad',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ POST /burst 200 in 154ms
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '03a38843-5306-4225-acc4-237697b75e91',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '076f0d42-6ac5-4d5c-a673-8136754a951f',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '06f16a49-8641-4267-8340-70d342b1ea7c',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '7736995b-1512-4b28-92c1-e69d08994c73',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 133ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '8d14987d-a77f-4024-a88c-48bc518b1587',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'bf0dd4a5-f122-4a89-a77c-7d9698edba46',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 79ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '108384ea-d57c-4d23-aa57-04d40c6850fc',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'a80fe4f0-b9c7-42ee-88c3-ed05ecb5100e',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 87ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '89322575-17cd-4c1a-923a-abf1602d3a0d',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'da496625-dbc6-4343-97ad-6195dfde2948',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 77ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '76e4f700-10cc-428e-8a38-e3ad83fd2e19',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '41667f8f-3bad-4ae2-b12e-9baea28048da',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 78ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'bc935a9b-a394-438f-9bc1-af1068ec3d96',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '255f61e6-3202-4f14-941f-93045935ee99',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 77ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '98574b16-8ff6-421c-a5bd-1454c18a5a39',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'c2edd6a5-b065-4b91-a9da-228a90cf0725',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 81ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'f583f560-5f4c-4a39-af78-5f5faf83915c',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'a3fe905a-7bc9-4cda-87d7-e5fb165f88da',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 98ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '4737cde2-241a-4e89-873b-b4e1b64b76d4',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'e9a4e276-c9fb-4469-a88d-a2efb97f5e65',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 86ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '0602eb65-2184-4efd-a085-c3e3640c7e2a',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '36486d4a-c330-4575-807a-4c631fc05645',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 77ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '828fb870-7ea5-429c-bc0d-f2cd2f074121',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'd45a18c8-6343-4cd1-8f46-bed18a215acc',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 81ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '94f9bfe2-6dff-4a77-9f88-2b69b45ebc64',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '92b75b15-3944-4672-a63e-ed30232b549c',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 77ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '3d713040-3661-4075-b737-e7d6a0ec66d5',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'e0044aff-6b53-4239-8777-3c46f5446a5a',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 96ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'fc992de7-426d-4a1f-94db-fb74b6cbe217',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '5ebab1b5-e037-462c-8cb0-ce3ff6e17a0a',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 108ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '88dca496-34c7-49bf-a518-e8cf032cb058',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 196ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '3b1760e1-2a75-446e-951a-f1e6f75a8cfe',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '6c4dc1d0-1fdd-4ff9-b976-02ca56ad83b6',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 231ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '71a2cabd-57b6-408b-9f85-cfc0305a617b',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '8855a194-6fa2-4572-a51b-b07185217309',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'aba3275c-95e4-472b-a236-d97dab6cabd3',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 84ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'bc2ac5f7-1b0b-43ef-9a66-234d4ee70a2c',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'd931e9e0-d861-4c9a-a61b-6c37f523810d',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 89ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'd5a5837f-c5df-4607-844f-7f60d338b3d3',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '09f593df-662e-41a6-a5b1-30679f949294',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 89ms
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '34f09f81-d3b1-4c7b-af56-6ccfe4433a5d',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '34f79e19-cc5c-4a7e-9592-df606957ca9d',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 385ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'ba5977f7-f492-4358-8e99-8c3228776d47',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '74d391b7-62ff-436c-a2d3-9a022bb7462c',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 88ms
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '35a48dad-f273-4253-9712-80b572b11190',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '411e9031-6d03-455b-978b-41158eba7b37',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+ GET / 200 in 85ms
+ ○ Compiling /resources ...
+ ✓ Compiled /resources in 1394ms (5241 modules)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getEC2Instances error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getEC2Instances (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:34:21)
+    at async Promise.all (index 0)
+    at async ResourcesPage (webpack-internal:///(rsc)/./src/app/resources/page.tsx:49:53) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '58f64570-33c3-4687-a37f-df655352dda2',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getRDSInstances error: InvalidClientTokenId: The security token included in the request is invalid.
+    at ProtocolLib.getErrorSchemaOrThrowBaseException (webpack-internal:///(rsc)/./node_modules/@aws-sdk/core/dist-es/submodules/protocols/ProtocolLib.js:67:67)
+    at AwsQueryProtocol.handleError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:110:65)
+    at AwsQueryProtocol.deserializeResponse (webpack-internal:///(rsc)/./node_modules/@aws-sdk/core/dist-es/submodules/protocols/query/AwsQueryProtocol.js:78:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:16:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getRDSInstances (webpack-internal:///(rsc)/./src/actions/resource-actions.ts:22:21)
+    at async Promise.all (index 1)
+    at async ResourcesPage (webpack-internal:///(rsc)/./src/app/resources/page.tsx:49:53) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 403,
+    requestId: '5c945ae2-4400-4e09-a43b-2a07ed7c4df0',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Type: 'Sender',
+  Code: 'InvalidClientTokenId',
+  Error: {
+    Type: 'Sender',
+    Code: 'InvalidClientTokenId',
+    Message: 'The security token included in the request is invalid.'
+  }
+}
+ ○ Compiling /logs ...
+ ✓ Compiled /logs in 673ms (5255 modules)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getRecentLogs error: UnrecognizedClientException: The security token included in the request is invalid.
+    at AwsJson1_1Protocol.handleError (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/core/dist-es/submodules/protocols/json/AwsJsonRpcProtocol.js:70:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async AwsJson1_1Protocol.deserializeResponse (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/submodules/protocols/RpcProtocol.js:75:13)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:16:24)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getRecentLogs (webpack-internal:///(action-browser)/./src/actions/log-actions.ts:41:28)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:418
+    at async rw (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:38:7978)
+    at async r6 (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1256)
+    at async doRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1438:30)
+    at async cacheEntry.responseCache.get.routeKind (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1599:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1507:28)
+    at async DevServer.renderPageComponent (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1931:24)
+    at async DevServer.renderToResponseImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1969:32)
+    at async DevServer.pipeImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:920:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:816:17)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/home/ankit/miniproject/dashboard/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:353:24)
+    at async requestHandlerImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 400,
+    requestId: '67c506a8-c70d-4348-a8ef-159a88685d60',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  __type: 'UnrecognizedClientException'
+}
+ POST /logs 200 in 511ms
+getRecentLogs error: UnrecognizedClientException: The security token included in the request is invalid.
+    at AwsJson1_1Protocol.handleError (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/core/dist-es/submodules/protocols/json/AwsJsonRpcProtocol.js:70:27)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async AwsJson1_1Protocol.deserializeResponse (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/submodules/protocols/RpcProtocol.js:75:13)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/submodules/schema/middleware/schemaDeserializationMiddleware.js:16:24)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(action-browser)/./node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getRecentLogs (webpack-internal:///(action-browser)/./src/actions/log-actions.ts:41:28)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:39:418
+    at async rw (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:38:7978)
+    at async r6 (/home/ankit/miniproject/dashboard/node_modules/next/dist/compiled/next-server/app-page.runtime.dev.js:41:1256)
+    at async doRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1438:30)
+    at async cacheEntry.responseCache.get.routeKind (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1599:28)
+    at async DevServer.renderToResponseWithComponentsImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1507:28)
+    at async DevServer.renderPageComponent (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1931:24)
+    at async DevServer.renderToResponseImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:1969:32)
+    at async DevServer.pipeImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:920:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/next-server.js:272:17)
+    at async DevServer.handleRequestImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/base-server.js:816:17)
+    at async /home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:339:20
+    at async Span.traceAsyncFn (/home/ankit/miniproject/dashboard/node_modules/next/dist/trace/trace.js:154:20)
+    at async DevServer.handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/dev/next-dev-server.js:336:24)
+    at async invokeRender (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:174:21)
+    at async handleRequest (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:353:24)
+    at async requestHandlerImpl (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/router-server.js:377:13)
+    at async Server.requestListener (/home/ankit/miniproject/dashboard/node_modules/next/dist/server/lib/start-server.js:141:13) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 400,
+    requestId: '8aa53631-b54b-4292-add4-7494c2130356',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  __type: 'UnrecognizedClientException'
+}
+ POST /logs 200 in 220ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 711ms (5282 modules)
+(node:12085) Warning: NodeDeprecationWarning: The AWS SDK for JavaScript (v3) will
+no longer support Node.js v18.20.8 in January 2026.
+
+To continue receiving updates to AWS services, bug fixes, and security
+updates please upgrade to a supported Node.js LTS version.
+
+More information can be found at: https://a.co/c895JFp
+getBurstStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getBurstStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:114:21)
+    at async Promise.all (index 2)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: '4f5a80bb-18e8-4595-9ac3-cbcd2308c6ec',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+getVPNStatus error: AuthFailure: AWS was not able to validate the provided access credentials
+    at throwDefaultError (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:11:22)
+    at eval (webpack-internal:///(rsc)/./node_modules/@smithy/smithy-client/dist-es/default-error-handler.js:20:9)
+    at de_CommandError (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/dist-es/protocols/Aws_ec2.js:17768:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-serde/dist-es/deserializerMiddleware.js:10:24)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/core/dist-es/middleware-http-signing/httpSigningMiddleware.js:23:20)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@smithy/middleware-retry/dist-es/retryMiddleware.js:42:46)
+    at async eval (webpack-internal:///(rsc)/./node_modules/@aws-sdk/client-ec2/node_modules/@aws-sdk/middleware-logger/dist-es/loggerMiddleware.js:9:26)
+    at async getVPNStatus (webpack-internal:///(rsc)/./src/actions/ec2-actions.ts:63:21)
+    at async Promise.all (index 1)
+    at async DashboardPage (webpack-internal:///(rsc)/./src/app/page.tsx:34:35) {
+  '$fault': 'client',
+  '$retryable': undefined,
+  '$metadata': {
+    httpStatusCode: 401,
+    requestId: 'a68bde77-c6f9-4932-b539-eb8fe03b90f8',
+    extendedRequestId: undefined,
+    cfId: undefined,
+    attempts: 1,
+    totalRetryDelay: 0
+  },
+  Code: 'AuthFailure'
+}
+[?25h
