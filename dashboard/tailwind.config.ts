@@ -43,6 +43,20 @@ const config: Config = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Cyberpunk Theme Colors
+        cyan: {
+          400: "#22d3ee",
+          500: "#06b6d4",
+          neon: "#0ff",
+        },
+        purple: {
+          neon: "#b026ff",
+        },
+        dark: {
+          bg: "#0a0a0f",
+          panel: "rgba(16, 18, 27, 0.6)",
+          border: "rgba(255, 255, 255, 0.05)",
+        }
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -51,18 +65,26 @@ const config: Config = {
       },
       keyframes: {
         "pulse-glow": {
-          "0%, 100%": { opacity: "1" },
-          "50%": { opacity: "0.5" },
+          "0%, 100%": { opacity: "1", boxShadow: "0 0 15px rgba(0, 255, 255, 0.5)" },
+          "50%": { opacity: "0.7", boxShadow: "0 0 5px rgba(0, 255, 255, 0.2)" },
         },
         "slide-in": {
           "0%": { transform: "translateX(-100%)", opacity: "0" },
           "100%": { transform: "translateX(0)", opacity: "1" },
         },
+        "scanline": {
+          "0%": { transform: "translateY(-100%)" },
+          "100%": { transform: "translateY(100%)" }
+        }
       },
       animation: {
-        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+        "pulse-glow": "pulse-glow 3s ease-in-out infinite",
         "slide-in": "slide-in 0.3s ease-out",
+        "scanline": "scanline 8s linear infinite",
       },
+      backgroundImage: {
+        'grid-pattern': "linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px)",
+      }
     },
   },
   plugins: [require("tailwindcss-animate")],
